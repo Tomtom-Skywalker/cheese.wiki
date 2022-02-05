@@ -1,1 +1,0 @@
-SUSKY BAKA
